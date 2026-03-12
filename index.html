@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир ИИ — Всё об Искусственном Интеллекте</title>
+    <meta name="description"
+        content="Узнайте всё об искусственном интеллекте: какие ИИ существуют, их типы, возможности и будущее технологий.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">МирИИ</span>
+            </a>
+            <input type="checkbox" id="menuToggle" class="menu-checkbox">
+            <label for="menuToggle" class="nav-toggle" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="#hero">Главная</a></li>
+                <li><a href="#about">Что такое ИИ</a></li>
+                <li><a href="#types">Типы ИИ</a></li>
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#stats">Статистика</a></li>
+                <li><a href="#timeline">История</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <!-- Animated background orbs -->
+        <div class="hero-orbs">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <div class="orb orb-4"></div>
+            <div class="orb orb-5"></div>
+        </div>
+        <!-- Animated grid -->
+        <div class="hero-grid-bg"></div>
+        <!-- Floating particles (CSS only) -->
+        <div class="particles">
+            <div class="particle p1"></div>
+            <div class="particle p2"></div>
+            <div class="particle p3"></div>
+            <div class="particle p4"></div>
+            <div class="particle p5"></div>
+            <div class="particle p6"></div>
+            <div class="particle p7"></div>
+            <div class="particle p8"></div>
+            <div class="particle p9"></div>
+            <div class="particle p10"></div>
+            <div class="particle p11"></div>
+            <div class="particle p12"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Будущее уже здесь
+            </div>
+            <h1 class="hero-title">
+                Мир<br>
+                <span class="gradient-text">Искусственного</span><br>
+                Интеллекта
+            </h1>
+            <p class="hero-subtitle">
+                Откройте для себя удивительный мир ИИ — от чат-ботов до систем,
+                которые меняют будущее человечества
+            </p>
+            <div class="hero-buttons">
+                <a href="#catalog" class="btn btn-primary">
+                    <span>Каталог ИИ</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#about" class="btn btn-glass">Узнать больше</a>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Введение</span>
+                <h2 class="section-title">Что такое <span class="gradient-text">ИИ</span>?</h2>
+                <p class="section-desc">Искусственный интеллект — это способность машин выполнять задачи, требующие
+                    человеческого разума</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-shine"></div>
+                    <div class="about-icon">🤖</div>
+                    <h3>Машинное обучение</h3>
+                    <p>ИИ учится на данных, находя закономерности и улучшая свои результаты без явного программирования
+                        каждого шага.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-shine"></div>
+                    <div class="about-icon">💬</div>
+                    <h3>Обработка языка</h3>
+                    <p>Современные ИИ понимают и генерируют текст на человеческом языке, ведут диалоги и создают
+                        контент.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-shine"></div>
+                    <div class="about-icon">👁️</div>
+                    <h3>Компьютерное зрение</h3>
+                    <p>ИИ анализирует изображения и видео, распознаёт лица, объекты и даже эмоции людей.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-shine"></div>
+                    <div class="about-icon">🎨</div>
+                    <h3>Генерация контента</h3>
+                    <p>ИИ создаёт изображения, музыку, код и видео — открывая новые горизонты для творчества.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-shine"></div>
+                    <div class="about-icon">🧬</div>
+                    <h3>Наука и медицина</h3>
+                    <p>ИИ помогает разрабатывать лекарства, диагностировать болезни и делать научные открытия.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-shine"></div>
+                    <div class="about-icon">🚗</div>
+                    <h3>Автономные системы</h3>
+                    <p>Беспилотные автомобили, дроны и роботы — ИИ делает машины самостоятельными.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types of AI Section -->
+    <section id="types" class="section types">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Классификация</span>
+                <h2 class="section-title">Типы <span class="gradient-text">ИИ</span></h2>
+                <p class="section-desc">Три основные категории искусственного интеллекта по уровню возможностей</p>
+            </div>
+            <div class="types-grid">
+                <div class="type-card type-narrow">
+                    <div class="type-card-border"></div>
+                    <div class="type-number">01</div>
+                    <div class="type-icon-wrap">🎯</div>
+                    <h3>Узкий ИИ <span>(ANI)</span></h3>
+                    <p class="type-desc">Специализируется на одной конкретной задаче. Все современные ИИ-системы.</p>
+                    <ul class="type-list">
+                        <li>Siri и Алиса</li>
+                        <li>Рекомендации YouTube</li>
+                        <li>Распознавание лиц</li>
+                        <li>ChatGPT, Claude, Gemini</li>
+                    </ul>
+                    <div class="type-badge badge-green">✅ Существует сейчас</div>
+                </div>
+                <div class="type-card type-general">
+                    <div class="type-card-border"></div>
+                    <div class="type-number">02</div>
+                    <div class="type-icon-wrap">🧠</div>
+                    <h3>Общий ИИ <span>(AGI)</span></h3>
+                    <p class="type-desc">Способен выполнять любую интеллектуальную задачу наравне с человеком.</p>
+                    <ul class="type-list">
+                        <li>Понимание эмоций</li>
+                        <li>Решение новых задач</li>
+                        <li>Творчество</li>
+                        <li>Самосознание</li>
+                    </ul>
+                    <div class="type-badge badge-blue">🔬 В разработке</div>
+                </div>
+                <div class="type-card type-super">
+                    <div class="type-card-border"></div>
+                    <div class="type-number">03</div>
+                    <div class="type-icon-wrap">⚡</div>
+                    <h3>Супер ИИ <span>(ASI)</span></h3>
+                    <p class="type-desc">Превосходит человеческий интеллект во всех областях. Будущее.</p>
+                    <ul class="type-list">
+                        <li>Научные прорывы</li>
+                        <li>Создание технологий</li>
+                        <li>Управление системами</li>
+                        <li>Сверхспособности</li>
+                    </ul>
+                    <div class="type-badge badge-amber">🔮 Теоретический</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Catalog Section -->
+    <section id="catalog" class="section catalog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Каталог</span>
+                <h2 class="section-title">Какие <span class="gradient-text">ИИ</span> существуют?</h2>
+                <p class="section-desc">Самые популярные и мощные ИИ-системы, которые меняют мир прямо сейчас</p>
+            </div>
+
+            <div class="catalog-grid">
+                <!-- ChatGPT -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #10a37f;">GP</div>
+                        <span class="ai-badge hot">🔥 №1 в мире</span>
+                    </div>
+                    <h3>ChatGPT</h3>
+                    <span class="ai-company">OpenAI</span>
+                    <p>Самый известный чат-бот с ИИ. Понимает контекст, пишет тексты, код и помогает с творчеством.</p>
+                    <div class="ai-tags">
+                        <span>Текст</span><span>Код</span><span>Анализ</span><span>Изображения</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2022</span>
+                        <span>👥 300M+ пользователей</span>
+                    </div>
+                </article>
+
+                <!-- Gemini -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #4285f4;">G</div>
+                        <span class="ai-badge power">⚡ Мультимодальный</span>
+                    </div>
+                    <h3>Gemini</h3>
+                    <span class="ai-company">Google DeepMind</span>
+                    <p>Мультимодальная модель от Google. Работает с текстом, изображениями, аудио и видео.</p>
+                    <div class="ai-tags">
+                        <span>Мультимодальный</span><span>Поиск</span><span>Код</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2023</span>
+                        <span>👥 Встроен в Google</span>
+                    </div>
+                </article>
+
+                <!-- Claude -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #d4a574;">CL</div>
+                        <span class="ai-badge safe">🛡️ Безопасный</span>
+                    </div>
+                    <h3>Claude</h3>
+                    <span class="ai-company">Anthropic</span>
+                    <p>ИИ-ассистент с фокусом на безопасность. Отлично анализирует документы и пишет код.</p>
+                    <div class="ai-tags">
+                        <span>Текст</span><span>Безопасность</span><span>Код</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2023</span>
+                        <span>👥 Быстро растёт</span>
+                    </div>
+                </article>
+
+                <!-- Midjourney -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #7c3aed;">MJ</div>
+                        <span class="ai-badge creative">🎨 Творческий</span>
+                    </div>
+                    <h3>Midjourney</h3>
+                    <span class="ai-company">Midjourney Inc.</span>
+                    <p>Генератор потрясающих изображений по текстовому описанию. Лучший для художественных работ.</p>
+                    <div class="ai-tags">
+                        <span>Изображения</span><span>Арт</span><span>Дизайн</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2022</span>
+                        <span>👥 16M+ пользователей</span>
+                    </div>
+                </article>
+
+                <!-- DALL-E -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #ff6b6b;">DE</div>
+                        <span class="ai-badge hot">🔥 Популярный</span>
+                    </div>
+                    <h3>DALL·E 3</h3>
+                    <span class="ai-company">OpenAI</span>
+                    <p>Мощный генератор изображений от OpenAI. Создаёт картинки по промптам с высокой точностью.</p>
+                    <div class="ai-tags">
+                        <span>Изображения</span><span>Промпты</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2023</span>
+                        <span>👥 В составе ChatGPT</span>
+                    </div>
+                </article>
+
+                <!-- Stable Diffusion -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #a855f7;">SD</div>
+                        <span class="ai-badge open">🆓 Open Source</span>
+                    </div>
+                    <h3>Stable Diffusion</h3>
+                    <span class="ai-company">Stability AI</span>
+                    <p>Открытая модель генерации изображений. Можно запускать на своём компьютере.</p>
+                    <div class="ai-tags">
+                        <span>Open Source</span><span>Изображения</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2022</span>
+                        <span>👥 10M+ загрузок</span>
+                    </div>
+                </article>
+
+                <!-- GitHub Copilot -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #1f6feb;">GC</div>
+                        <span class="ai-badge power">💻 Для разработчиков</span>
+                    </div>
+                    <h3>GitHub Copilot</h3>
+                    <span class="ai-company">GitHub / Microsoft</span>
+                    <p>ИИ-помощник для программистов. Автоматически дописывает код и генерирует функции.</p>
+                    <div class="ai-tags">
+                        <span>Код</span><span>Автодополнение</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2021</span>
+                        <span>👥 1.8M+ разработчиков</span>
+                    </div>
+                </article>
+
+                <!-- Suno -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #f472b6;">SN</div>
+                        <span class="ai-badge creative">🎵 Музыка</span>
+                    </div>
+                    <h3>Suno AI</h3>
+                    <span class="ai-company">Suno Inc.</span>
+                    <p>Генератор музыки с ИИ. Создаёт полноценные песни с вокалом и инструментами.</p>
+                    <div class="ai-tags">
+                        <span>Музыка</span><span>Аудио</span><span>Вокал</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2023</span>
+                        <span>👥 12M+ пользователей</span>
+                    </div>
+                </article>
+
+                <!-- Sora -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #0ea5e9;">SO</div>
+                        <span class="ai-badge power">🎬 Видео</span>
+                    </div>
+                    <h3>Sora</h3>
+                    <span class="ai-company">OpenAI</span>
+                    <p>Революционный генератор видео. Создаёт реалистичные ролики по текстовому описанию.</p>
+                    <div class="ai-tags">
+                        <span>Видео</span><span>Генерация</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2024</span>
+                        <span>👥 Новинка</span>
+                    </div>
+                </article>
+
+                <!-- Perplexity -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #22d3ee;">PX</div>
+                        <span class="ai-badge safe">🔍 Поиск</span>
+                    </div>
+                    <h3>Perplexity</h3>
+                    <span class="ai-company">Perplexity AI</span>
+                    <p>ИИ-поисковик нового поколения. Отвечает с ссылками на источники, как исследователь.</p>
+                    <div class="ai-tags">
+                        <span>Поиск</span><span>Источники</span><span>Анализ</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2022</span>
+                        <span>👥 15M+ пользователей</span>
+                    </div>
+                </article>
+
+                <!-- YandexGPT -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #fc3f1d;">YA</div>
+                        <span class="ai-badge ru">🇷🇺 Российский</span>
+                    </div>
+                    <h3>YandexGPT</h3>
+                    <span class="ai-company">Яндекс</span>
+                    <p>Российская языковая модель, встроенная в Алису и все сервисы Яндекса.</p>
+                    <div class="ai-tags">
+                        <span>Русский</span><span>Алиса</span><span>Поиск</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2023</span>
+                        <span>👥 Встроен в Яндекс</span>
+                    </div>
+                </article>
+
+                <!-- GigaChat -->
+                <article class="ai-card">
+                    <div class="ai-card-glow"></div>
+                    <div class="ai-card-top">
+                        <div class="ai-logo" style="--logo-color: #2dc653;">GC</div>
+                        <span class="ai-badge ru">🇷🇺 Российский</span>
+                    </div>
+                    <h3>GigaChat</h3>
+                    <span class="ai-company">Сбер</span>
+                    <p>ИИ-чат-бот от Сбера. Работает с текстом и изображениями, понимает русский язык.</p>
+                    <div class="ai-tags">
+                        <span>Русский</span><span>Текст</span><span>Изображения</span>
+                    </div>
+                    <div class="ai-footer">
+                        <span>📅 2023</span>
+                        <span>👥 5M+ пользователей</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="section stats">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Цифры</span>
+                <h2 class="section-title">ИИ в <span class="gradient-text">цифрах</span></h2>
+                <p class="section-desc">Масштабы развития искусственного интеллекта поражают воображение</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-ring">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="42" class="ring-bg" />
+                            <circle cx="50" cy="50" r="42" class="ring-fill ring-1" />
+                        </svg>
+                        <div class="stat-icon">📈</div>
+                    </div>
+                    <div class="stat-value">$184 млрд</div>
+                    <div class="stat-label">Рынок ИИ в 2025 году</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-ring">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="42" class="ring-bg" />
+                            <circle cx="50" cy="50" r="42" class="ring-fill ring-2" />
+                        </svg>
+                        <div class="stat-icon">🏢</div>
+                    </div>
+                    <div class="stat-value">72 000+</div>
+                    <div class="stat-label">Компаний работают с ИИ</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-ring">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="42" class="ring-bg" />
+                            <circle cx="50" cy="50" r="42" class="ring-fill ring-3" />
+                        </svg>
+                        <div class="stat-icon">👨‍💻</div>
+                    </div>
+                    <div class="stat-value">77%</div>
+                    <div class="stat-label">Компаний внедряют ИИ</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-ring">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="42" class="ring-bg" />
+                            <circle cx="50" cy="50" r="42" class="ring-fill ring-4" />
+                        </svg>
+                        <div class="stat-icon">🌍</div>
+                    </div>
+                    <div class="stat-value">97 млн</div>
+                    <div class="stat-label">Новых рабочих мест от ИИ</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">История</span>
+                <h2 class="section-title">История <span class="gradient-text">ИИ</span></h2>
+                <p class="section-desc">Путь от идеи до революции, которая изменила мир</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">1950</span>
+                        <h3>Тест Тьюринга</h3>
+                        <p>Алан Тьюринг предложил тест для определения, может ли машина мыслить как человек.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">1956</span>
+                        <h3>Рождение ИИ</h3>
+                        <p>На конференции в Дартмуте впервые был введён термин «Искусственный интеллект».</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">1997</span>
+                        <h3>Deep Blue vs Каспаров</h3>
+                        <p>Компьютер IBM Deep Blue обыграл чемпиона мира по шахматам Гарри Каспарова.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2011</span>
+                        <h3>Siri от Apple</h3>
+                        <p>Apple представила Siri — первого массового голосового помощника с ИИ.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2016</span>
+                        <h3>AlphaGo побеждает</h3>
+                        <p>ИИ от DeepMind обыграл чемпиона по Го — задача, считавшаяся непосильной для ИИ.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2020</span>
+                        <h3>GPT-3 потрясает мир</h3>
+                        <p>OpenAI выпустила GPT-3 — модель со 175 миллиардами параметров.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2022</span>
+                        <h3>ChatGPT меняет всё</h3>
+                        <p>Запуск ChatGPT — ИИ стал доступен каждому. 100 млн пользователей за 2 месяца.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-year">2024–26</span>
+                        <h3>Эра мультимодальных ИИ</h3>
+                        <p>Gemini, GPT-4o, Claude — ИИ работает с текстом, изображениями, аудио и видео.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🧠</span>
+                        <span class="logo-text">МирИИ</span>
+                    </div>
+                    <p>Ваш гид в мире искусственного интеллекта. Технологии будущего — сегодня.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Навигация</h4>
+                    <a href="#hero">Главная</a>
+                    <a href="#about">Что такое ИИ</a>
+                    <a href="#types">Типы ИИ</a>
+                    <a href="#catalog">Каталог ИИ</a>
+                    <a href="#stats">Статистика</a>
+                    <a href="#timeline">История</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 МирИИ — Сделано с ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
